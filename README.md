@@ -1,9 +1,7 @@
-# 🌟 Data Portfolio – Caroline M.
+# 🌟 Portfolio – Caroline.
 
-Welcome to my Data Portfolio!  
-Here I showcase my analytical and engineering projects, structured by **business domain** and **technology**.
-
-This portfolio highlights my skills in **Python, SQL, Power BI, Excel, R, Alteryx**, with a focus on applied business cases.
+Welcome! 
+This portfolio showcases a selection of my projects. Each one explores specific questions and challenges I’ve encountered throughout my experience and online projects. Together, they reflect my learning process, technical growth, and curiosity.
 
 ---
 
